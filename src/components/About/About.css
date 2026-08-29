@@ -1,0 +1,45 @@
+.about {
+  min-height: 100vh;
+  padding: 8rem 2rem;
+  box-sizing: border-box;
+}
+
+.about-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #111;
+}
+
+.about-label,
+.about-category {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 6rem;
+  padding-top: 5rem;
+}
+
+.about-heading {
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  line-height: 0.9;
+  letter-spacing: -0.055em;
+  font-weight: 700;
+  margin: 0;
+}
+
+.about-description {
+  max-width: 400px;
+  align-self: end;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.about-description p + p {
+  margin-top: 1.5rem;
+}
