@@ -1,0 +1,104 @@
+.contact {
+  padding: 10rem 2rem 8rem;
+}
+
+.contact-label {
+  display: flex;
+  justify-content: space-between;
+
+  padding-bottom: 1.5rem;
+
+  border-bottom: 1px solid #111;
+
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+}
+
+.contact-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 6rem;
+
+  align-items: end;
+
+  padding: 6rem 0 8rem;
+}
+
+.contact-heading {
+  margin: 0;
+
+  font-size: clamp(7rem, 17vw, 17rem);
+  line-height: 0.75;
+  letter-spacing: -0.08em;
+  font-weight: 700;
+}
+
+.contact-description {
+  max-width: 350px;
+
+  margin: 0;
+
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* =========================
+   LINKS
+========================= */
+
+.contact-links {
+  border-top: 1px solid #111;
+}
+
+.contact-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 1.5rem 0;
+
+  border-bottom: 1px solid #111;
+
+  color: #111;
+  text-decoration: none;
+
+  font-size: clamp(1.5rem, 3vw, 3rem);
+
+  transition:
+    padding 0.3s ease,
+    opacity 0.3s ease;
+}
+
+.contact-link:hover {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.contact-link span:last-child {
+  font-size: 1.5rem;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .contact {
+    padding: 7rem 1.25rem 5rem;
+  }
+
+  .contact-content {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+
+    padding: 5rem 0 6rem;
+  }
+
+  .contact-heading {
+    font-size: clamp(5rem, 24vw, 10rem);
+  }
+
+  .contact-link {
+    font-size: 1.5rem;
+  }
+}
