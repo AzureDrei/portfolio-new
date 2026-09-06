@@ -1,0 +1,114 @@
+.footer {
+  padding: 4rem 2rem 2rem;
+
+  border-top: 1px solid #111;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+}
+
+.footer-main {
+  padding: 8rem 0 6rem;
+
+  overflow: hidden;
+}
+
+.footer-main h2 {
+  margin: 0;
+
+  font-size: clamp(7rem, 22vw, 24rem);
+  line-height: 0.7;
+  letter-spacing: -0.09em;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.footer-navigation {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+
+  gap: 4rem;
+
+  padding: 2rem 0 5rem;
+
+  border-top: 1px solid #111;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+
+  gap: 0.75rem;
+
+  font-size: 0.8rem;
+}
+
+.footer-label {
+  margin-bottom: 1rem;
+
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+
+  opacity: 0.5;
+}
+
+.footer-column a {
+  color: #111;
+  text-decoration: none;
+
+  transition: opacity 0.3s ease;
+}
+
+.footer-column a:hover {
+  opacity: 0.5;
+}
+
+/* =========================
+   BOTTOM
+========================= */
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+
+  padding-top: 1.5rem;
+
+  border-top: 1px solid #111;
+
+  font-size: 0.65rem;
+  letter-spacing: 0.1em;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 3rem 1.25rem 1.5rem;
+  }
+
+  .footer-main {
+    padding: 6rem 0 4rem;
+  }
+
+  .footer-navigation {
+    grid-template-columns: 1fr 1fr;
+
+    gap: 3rem;
+
+    padding-bottom: 4rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+}
